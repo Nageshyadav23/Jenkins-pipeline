@@ -3,7 +3,9 @@ agent any
 stages{
 stage ('print'){
 steps{
-echo 'hello i am a jenkins file from github'}
+echo 'hello i am a jenkins file from github'
+echo 'hi i am changing my script'
+}
 }
 }
 }
