@@ -1,0 +1,8 @@
+pipeline{
+agent any
+stages{
+stage ('print'){
+echo 'hello i am a jenkins file from github'
+}
+}
+}
