@@ -2,7 +2,8 @@ pipeline{
 agent any
 stages{
 stage ('print'){
-echo 'hello i am a jenkins file from github'
+steps{
+echo 'hello i am a jenkins file from github'}
 }
 }
 }
